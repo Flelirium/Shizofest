@@ -1,0 +1,82 @@
+{
+  "scene": [
+    {
+      "id": 1,
+      "name": "Scene Core Arm Warmers",
+      "description": "Black and white striped arm warmers with skeleton print. A scene wardrobe essential.",
+      "price": 9.99,
+      "image": "/Images/Scene core arm warmers.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Gir Backpack",
+      "description": "Invader Zim GIR plushie backpack. Carry your stuff with your favorite little robot.",
+      "price": 24.99,
+      "image": "/Images/Gir Backpack.jpg"
+    }
+  ],
+  "emo": [
+    {
+      "id": 3,
+      "name": "Black And White Striped Mesh Gloves",
+      "description": "Fingerless mesh gloves in classic black and white stripes. The finishing touch to any emo look.",
+      "price": 11,
+      "image": "/Images/emo gloves.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Skull Headphones",
+      "description": "Bold skull-print headphones for those who like their music loud and their aesthetic louder.",
+      "price": 50,
+      "image": "/Images/emo headphones.jpg"
+    }
+  ],
+  "goth": [
+    {
+      "id": 5,
+      "name": "Bat & Crucifix Necklace",
+      "description": "A striking layered necklace combining bat and crucifix pendants. Dark, elegant and unapologetic.",
+      "price": 20,
+      "image": "/Images/batncrucifix.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Rivet Goth Tie",
+      "description": "Sleek black tie with silver rivet detailing. Makes corporate look like a funeral — in the best way.",
+      "price": 35,
+      "image": "/Images/Rivet Goth Tie.jpg"
+    }
+  ],
+  "punk": [
+    {
+      "id": 7,
+      "name": "Spiked Collar",
+      "description": "Black leather collar lined with silver spikes. Adjustable fit, zero apologies.",
+      "price": 14.99,
+      "image": "/Images/spiked-collar.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Razor Collar",
+      "description": "Black leather collar with razor blade charms. Not for the faint of heart.",
+      "price": 14.99,
+      "image": "/Images/punk razor.jpg"
+    }
+  ],
+  "gyaru": [
+    {
+      "id": 9,
+      "name": "Gyaru Cute Hairclip",
+      "description": "Sweet and sparkly hairclip straight out of a Harajuku daydream. Kawaii chaos guaranteed.",
+      "price": 14.99,
+      "image": "/Images/Depop Accessory.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Raccoon Tail Bag Charm",
+      "description": "Fluffy faux raccoon tail bag charm. Clip it on and let your feral side show.",
+      "price": 14.99,
+      "image": "/Images/Raccoon Tail.jpg"
+    }
+  ]
+}

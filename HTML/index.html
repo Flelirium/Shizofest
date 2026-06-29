@@ -3,35 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../CSS/style.css">
-    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/CSS/style.css">
+    <title>Fulgentius</title>
 </head>
 <body>
     <div class="container">
             <div class="header">
                 <h1>Fulgentius</h1>
-                <a href="https://www.youtube.com/watch?v=LsQONKoKHOE">
-                <p>Being weird is a fashion choice</p>
-                </a>
+                <p><a href="https://www.youtube.com/watch?v=LsQONKoKHOE">Being weird is a fashion choice</a></p>
             </div>
 
             <h3>Featured Products</h3>
 
             <div class="featured-products">
-                <a href="product1.html">
-                    <img src="../Images/Scene core arm warmers.jpg">
+                <a href="/shop/scene">
+                    <img src="/Images/Scene core arm warmers.jpg">
                 </a>
-                <a href="product2.html">
-                    <img src="../Images/Gir Backpack.jpg">
+                <a href="/shop/emo">
+                    <img src="/Images/emo gloves.jpg">
                 </a>
-                <a href="product3.html">
-                    <img src="../Images/0f42209e83c034c2473e7db9819c63d8.jpg">
+                <a href="/shop/goth">
+                    <img src="/Images/Rivet Goth Tie.jpg">
                 </a>
-                <a href="product4.html">
-                    <img src="../Images/80fee5530e39a715d971e29c4d83f175.jpg">
+                <a href="/shop/punk">
+                    <img src="/Images/spiked-collar.jpg">
                 </a>
-                <a href="product5.html">
-                    <img src="../Images/80fee5530e39a715d971e29c4d83f175.jpg">
+                <a href="/shop/gyaru">
+                    <img src="/Images/Raccoon Tail.jpg">
                 </a>
 
             </div>
@@ -39,39 +38,42 @@
             
 
             <div class="fire-section">
-               <img src="../Images/fire.gif" alt="fire" class="fire-gif">
+               <img src="/Images/fire.gif" alt="fire" class="fire-gif">
             </div>
 
+            <div>
+           <div class="navbar-row">
+            <img src="/Images/emojies.gif" class="emoji-gif emoji-flip">
             <nav class="navbar">
-                    <button class="nav-button">Navigation</button>
+                <button class="nav-button">Navigation</button>
+                <div class="nav-menu">
+                    <a href="/">Home</a>
+                    <a href="/shop/scene">Scene</a>
+                    <a href="/shop/emo">Emo</a>
+                    <a href="/shop/goth">Goth</a>
+                    <a href="/shop/punk">Punk</a>
+                    <a href="/shop/gyaru">Gyaru</a>
+                </div>
+            </nav>
+            <img src="/Images/emojies.gif" class="emoji-gif">
+        </div>
 
-                    <div class="nav-menu">
-                        <a href="index.html">Scene</a>
-                        <a href="shop.html">Emo</a>
-                        <a href="about.html">Goth</a>
-                        <a href="contact.html">Punk</a>
-                        <a href="contact.html">Gyaru</a>
-                    </div>
-                </nav>
+                <div class="photo-of-week">
+                <h3>Photo of the Week</h3>
+                <img id="week-photo" src="" alt="Photo of the week" style="display:none; width:100%; max-height:400px; object-fit:cover;">
+                <p id="no-photo" style="color:wheat;">No photo yet this week!</p>
+                <p style="color:wheat; margin-top:20px;">Submit your style:</p>
+                <input type="file" id="photo-input" accept="image/*">
+                <button onclick="submitPhoto()">Submit</button>
+                <p id="upload-status" style="color:#63f12b;"></p>
+            </div>
 
-                <img src="../Images/emojies.gif" class="side-gif-left-emoji">
-                <img src="../Images/emojies.gif" class="side-gif-right-emoji">
-    </div>
-    <img src="../Images/skullroll.gif" class="side-gif-left">
-    <img src="../Images/skullroll.gif" class="side-gif-right">
 
-    
-    
+                
+              </div>
+    <img src="/Images/skullroll.gif" class="side-gif-left">
+    <img src="/Images/skullroll.gif" class="side-gif-right">
+
+    <script src="/main.js"></script>
 </body>
 </html>
-
-<!--<div class="products">
-        <div class="card">
-            <img src="../Images/Scene core arm warmers.jpg" alt="">
-            <h3>Funny Mask</h3>
-            <p>Ancient fun</p>
-            <p>7.99 euro</p>
-
-            <a href="product1.html">View</a>
-        </div>
-    </div> -->

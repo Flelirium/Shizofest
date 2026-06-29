@@ -1,0 +1,66 @@
+body {
+  background: #111;
+  color: #63f12b;
+  font-family: 'Courier New', monospace;
+  padding: 20px;
+}
+
+h1 {
+  color: #63f12b;
+  margin-bottom: 20px;
+}
+
+input[type="password"] {
+  background: #000;
+  border: 1px solid #63f12b;
+  color: #63f12b;
+  padding: 8px;
+}
+
+button {
+  background: #000;
+  border: 1px solid #63f12b;
+  color: #63f12b;
+  padding: 8px 16px;
+  cursor: pointer;
+  margin: 4px;
+}
+
+button:hover {
+  background: #63f12b;
+  color: #000;
+}
+
+button.reject {
+  border-color: red;
+  color: red;
+}
+
+button.reject:hover {
+  background: red;
+  color: #000;
+}
+
+.photo-card {
+  border: 1px solid #333;
+  padding: 10px;
+  margin: 10px 0;
+  display: inline-block;
+}
+
+.photo-card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  margin-bottom: 8px;
+}
+
+#login-section,
+#admin-section {
+  max-width: 800px;
+}
+
+#admin-section {
+  display: none;
+}

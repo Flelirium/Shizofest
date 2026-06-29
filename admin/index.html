@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Fulgentius Admin</title>
+  <link rel="stylesheet" href="/admin/admin.css">
+</head>
+
+<body>
+
+  <div id="login-section">
+    <h1>Fulgentius Admin :3</h1>
+    <input type="password" id="password" placeholder="Enter password">
+    <button onclick="login()">Login</button>
+    <p id="login-error" style="color:red;"></p>
+  </div>
+
+  <div id="admin-section">
+    <h1>Pending Photos</h1>
+    <button onclick="logout()" style="margin-bottom:20px;">Logout</button>
+    <div id="pending-photos"></div>
+
+    <h2 style="margin-top: 40px;">Add Product</h2>
+    <div id="add-product-form">
+      <select id="product-category">
+        <option value="scene">Scene</option>
+        <option value="emo">Emo</option>
+        <option value="goth">Goth</option>
+        <option value="punk">Punk</option>
+        <option value="gyaru">Gyaru</option>
+      </select>
+      <br><br>
+      <input type="text" id="product-name" placeholder="Product name">
+      <br><br>
+      <input type="text" id="product-description" placeholder="Description">
+      <br><br>
+      <input type="number" id="product-price" placeholder="Price" step="0.01">
+      <br><br>
+      <input type="file" id="product-image-file" accept="image/*">
+      <p id="image-preview-label" style="color:wheat; font-size:13px;"></p>
+      <img id="image-preview"
+        style="display:none; width:100px; height:100px; object-fit:cover; border:1px solid #63f12b; margin-top:8px;">
+      <br><br>
+      <button onclick="addProduct()">Add Product</button>
+      <p id="product-status"></p>
+    </div>
+  </div>
+
+  <script src="/admin/admin.js"></script>
+</body>
+
+</html>
